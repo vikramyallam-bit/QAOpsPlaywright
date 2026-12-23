@@ -11,7 +11,7 @@ test("End to End Test case from test By role and Get by Label ",async({page})=>{
     await page.locator('.card-body b').first().waitFor();
   //  await page.locator('.card-body b').filter({hasText:' Add To Cart'}).click();
 
-     await page.locator(".card-body").filter({hasText:"ZARA COAT 3"})
+        await page.locator(".card-body").filter({hasText:"ZARA COAT 3"})
    .getByRole("button",{name:"Add to Cart"}).click();
 
 

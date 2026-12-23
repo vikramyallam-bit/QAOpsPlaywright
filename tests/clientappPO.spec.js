@@ -10,7 +10,7 @@ test('Client App login', async ({page})=>
         await page.locator("#userEmail").fill(email);
         await page.locator("#userPassword").type("Gopi@659");
           await page.locator("[value='Login']").click();
-        await page.waitForLoadState('networkidle');
+            await page.waitForLoadState('networkidle');
 
         const titles= await page.locator(".card-body b").allTextContents();
 
