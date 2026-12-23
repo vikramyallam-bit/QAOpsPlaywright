@@ -9,7 +9,7 @@ test('Client App login', async ({page})=>
         await page.goto("https://rahulshettyacademy.com/client");
         await page.locator("#userEmail").fill(email);
         await page.locator("#userPassword").type("Gopi@659");
-        await page.locator("[value='Login']").click();
+          await page.locator("[value='Login']").click();
         await page.waitForLoadState('networkidle');
 
         const titles= await page.locator(".card-body b").allTextContents();

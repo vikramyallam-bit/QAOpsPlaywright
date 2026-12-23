@@ -9,7 +9,7 @@ test("End to End Scenario",async({page})=>{
     const email="gopi.guntupalli18@gmail.com";
     const product_Name="ZARA COAT 3";
     await page.goto("https://rahulshettyacademy.com/client");
-    await page.locator('#userEmail').fill("gopi.guntupalli18@gmail.com");
+      await page.locator('#userEmail').fill("gopi.guntupalli18@gmail.com");
     await page.locator('#userPassword').fill("Gopi@659");
     await page.locator('#login').click();
     await page.waitForLoadState('networkidle');

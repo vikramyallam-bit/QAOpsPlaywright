@@ -21,7 +21,7 @@ const config=({
             timeout:5000
          },
         reporter: [
-            ['list'],
+               ['list'],
             ['html'],
             ['allure-playwright']
          ],
