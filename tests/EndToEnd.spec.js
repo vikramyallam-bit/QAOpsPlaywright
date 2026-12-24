@@ -15,6 +15,9 @@ test("End to End Test case from test By role and Get by Label ",async({page})=>{
    .getByRole("button",{name:"Add to Cart"}).click();
 
 
+
+
+
   //  await page.getByRole("button",{name:'Cart'}).click();
 
      await page.getByRole("listitem").getByRole('button',{name:"Cart"}).click();
@@ -22,6 +25,7 @@ test("End to End Test case from test By role and Get by Label ",async({page})=>{
 
     await page.locator('div li').first().waitFor();
     await page.getByText('ZARA COAT 3').isVisible();
+     await page.getByText('ZARA COAT 3').isVisible();
     await page.getByRole("button",{name:'Checkout'}).click();
     await page.getByPlaceholder('Select Country').pressSequentially('ind');
    // await page.getByRole('button',{name:'India'}).nth(2).click();

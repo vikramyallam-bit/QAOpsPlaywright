@@ -7,6 +7,8 @@ test("Full booking flow with event creation",async({page})=>{
     await page.locator("#password").fill("Gopi@659");
     await page.getByRole("button",{name:"Sign In"}).click();
     await page.getByText("Browse Events →").isVisible();
+    //another time
+      await page.getByText("Browse Events →").isVisible();
     await page.locator(".relative button.flex").click();
     //await page.locator("//a[text='Manage Events']").click();
     await page.getByRole('navigation').getByRole('link', { name: 'Manage Events' }).click();
