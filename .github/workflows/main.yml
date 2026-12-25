@@ -34,6 +34,7 @@ jobs:
       - name: Azure Login
         uses: azure/login@v3
         with:
+          auth-type: SERVICE_PRINCIPAL
           creds: ${{ secrets.AZURE_CREDENTIALS }}
 
       # Alternative Azure Login using OIDC
