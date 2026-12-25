@@ -30,9 +30,10 @@ test("End to End Test case from test By role and Get by Label ",async({page})=>{
     await page.getByPlaceholder('Select Country').pressSequentially('ind');
    // await page.getByRole('button',{name:'India'}).nth(2).click();
       await page.getByRole("button",{name :"India"}).nth(1).click();
-   
+   //this is for testing purpose 
 
   // await page.getByRole('button',{name:"Place Order "}).click();
+  //await 
     await page.getByText("PLACE ORDER").click();
     //hello testing purpose 
     await expect(page.getByText(' Thankyou for the order. ')).toBeVisible();
