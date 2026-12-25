@@ -56,6 +56,7 @@ test("Full booking flow with event creation",async({page})=>{
     
     console.log(eventsname);
     console.log(eventscount);
+     console.log(eventsname);
     
     for(let i=0;i<eventscount;i++)
     {
