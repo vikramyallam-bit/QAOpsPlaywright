@@ -33,6 +33,7 @@ test("End to End Test case from test By role and Get by Label ",async({page})=>{
    //this is for testing purpose 
 
   // await page.getByRole('button',{name:"Place Order "}).click();
+  //await 
     await page.getByText("PLACE ORDER").click();
     await expect(page.getByText(' Thankyou for the order. ')).toBeVisible();
 
